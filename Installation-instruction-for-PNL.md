@@ -15,3 +15,5 @@ References:
 https://anaconda.org/pytorch/pytorch-cuda/files
 
 https://www.reddit.com/r/pytorch/comments/11z9vkf/pytorch_installation_with_cuda_121/
+
+https://pytorch.org/get-started/locally/
